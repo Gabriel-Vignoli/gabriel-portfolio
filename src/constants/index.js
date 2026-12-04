@@ -507,8 +507,8 @@ const ABOUT_LOCATION = {
       subtitle: "Conheça o desenvolvedor por trás do código",
       image: "/images/gabriel.jpg",
       description: [
-        "Olá! Sou o Gabriel 👋, estudante de Análise e Desenvolvimento de Sistemas na FATEC Mococa e desenvolvedor júnior em busca da minha primeira oportunidade na área.",
-        "Trabalho principalmente com JavaScript, TypeScript, React, Next.js, Node.js, PostgreSQL, Prisma e TailwindCSS. Ggosto de deixar tudo com uma boa experiência de uso.",
+        "Olá! Sou o Gabriel 👋, estudante de Análise e Desenvolvimento de Sistemas na FATEC Mococa e estagiário de desenvolvimento na OAK Agência, onde automatizo processos e construo o dashboard de marketing dos clientes.",
+        "Trabalho principalmente com JavaScript, TypeScript, React, Next.js, Node.js, PostgreSQL, Prisma e TailwindCSS. Gosto de deixar tudo com uma boa experiência de uso.",
         "Sou bastante focado em UI limpa, boa UX e em escrever código organizado e fácil de manter.",
         "Fora da programação, você me encontra treinando musculação, correndo, andando de bicicleta ou curtindo um bom jogo no PC ",
       ],

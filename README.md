@@ -207,7 +207,7 @@ The app is a static Vite build and works on any static host. It is currently dep
 ## 👤 Author
 
 **Gabriel Vignoli**
-Junior developer and Systems Analysis and Development student at FATEC Mococa, open to Junior Developer and Intern roles.
+Systems Analysis and Development student at FATEC Mococa and developer intern at OAK Agência, where I automate processes and build the clients' marketing dashboard.
 
 - GitHub: [@Gabriel-Vignoli](https://github.com/Gabriel-Vignoli)
 - LinkedIn: [@Gabriel Vignoli](https://www.linkedin.com/in/gabriel-vignoli)
